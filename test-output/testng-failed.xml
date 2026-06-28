@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [StackDemo Automation Regression Suite]" guice-stage="DEVELOPMENT" verbose="2">
+  <test thread-count="5" name="Login Tests(failed)" verbose="2">
+    <classes>
+      <class name="com.tests.LoginTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setupReport"/>
+          <include name="emptyCredentialsLoginTest"/>
+          <include name="flushReport"/>
+          <include name="validLoginTest"/>
+          <include name="setUp"/>
+          <include name="invalidLoginTest"/>
+        </methods>
+      </class> <!-- com.tests.LoginTest -->
+    </classes>
+  </test> <!-- Login Tests(failed) -->
+  <test thread-count="5" name="Cart Tests(failed)" verbose="2">
+    <classes>
+      <class name="com.tests.AddToCartTest">
+        <methods>
+          <include name="testAddMultipleItemsToCart"/>
+          <include name="tearDown"/>
+          <include name="setupReport"/>
+          <include name="testAddSingleItemToCart"/>
+          <include name="flushReport"/>
+          <include name="setUp"/>
+          <include name="testRemoveItemFromCart"/>
+        </methods>
+      </class> <!-- com.tests.AddToCartTest -->
+    </classes>
+  </test> <!-- Cart Tests(failed) -->
+  <test thread-count="5" name="Checkout Tests(failed)" verbose="2">
+    <classes>
+      <class name="com.tests.CheckoutTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setupReport"/>
+          <include name="flushReport"/>
+          <include name="setUp"/>
+          <include name="testCheckoutWithoutAddingItems"/>
+          <include name="testPlaceOrderWithValidDetails"/>
+        </methods>
+      </class> <!-- com.tests.CheckoutTest -->
+    </classes>
+  </test> <!-- Checkout Tests(failed) -->
+</suite> <!-- Failed suite [StackDemo Automation Regression Suite] -->
